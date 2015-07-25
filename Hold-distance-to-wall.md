@@ -6,6 +6,7 @@ As we started with a wall follower in 2012, we had a few experiences with this. 
 So, with two sensors, you have two informations:
 - the distance of the robot to the wall
 - the angle of the robot to the wall
+
 With these information, you can simply programm a nice regulator to calculate the speed for the two motors on each side. To get to the regulator: There are many types of regulators, like a simple P (proportional), PI (proportional and integral) or PID (proportional, integral and differential), but for our task with a not too fast robot and not too slow sensors, we only need a P regulator.
 We have to calculate the relative angle to the wall (like 0 means even to the wall, negative value or positive value not even in one or the other direction) and a relative distance (like 400 is the distance we want to keep from the wall). They may be unitless, but should be linear (if you use the old generation Sharp distance sensors like GP2D120 or so, you have to linearize them, this may take some time until you get good results).
 Now, we somehow have to calculate the distance and the angle to a speed of the left and right motor.
