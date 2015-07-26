@@ -44,5 +44,8 @@ The whole pseudo-code then looks like this:
 	SPEED_RIGHT = MAXIMUM_SPEED + STEERINGVAL;
 
 As said, you need to figure out the factors by yourself as this depends on your robot. One thing we can say is that on our configuration, the factor for the distance is 0.6 * factor for the angle. This means the robot has a higher priority on aligning to the angle than to the distance, but the distance is still important.
-	
-Find in drive.c line 131
+
+You can find this in drive.c line 131
+
+Here is a diagram showing the connection between our driving functions:
+![](https://raw.githubusercontent.com/Diphthong/rcj2015/master/documentation/robocup_documenation_drive.png)
